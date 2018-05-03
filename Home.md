@@ -16,7 +16,7 @@ This is a demo we need for user feedback
    
 Photos appear at max level of clustering
 
-#MVP (To be determined by user feedback) 
+#[MVP](https://en.wikipedia.org/wiki/Minimum_viable_product)(To be determined by user feedback) 
 - Ideas
 - Zoom past current minimum zoom, to see specific locations of trees
 - Allows uers to identify which point is corrisponding with image
