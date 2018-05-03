@@ -1,9 +1,10 @@
-Welcome to the treetracker-web-map wiki!
+Welcome to the Treetracker-web-map wiki
 
 This map is created to be used on other organizations websites. 
 Primary users are individual donors. 
 
-# Minimum Demo (This is a demo we need for user feedback)
+# Minimum Demo 
+This is a demo we need for user feedback
 
 *  **DONE** A custom URL with the with the donors trees (Donor may have thousands of trees or one tree) **DONE**
 - The link 
