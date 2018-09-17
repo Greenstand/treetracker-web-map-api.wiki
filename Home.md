@@ -33,3 +33,6 @@ Ideas
 - Allows users to identify which point is corresponding with image
 - Turn markers off/on and see trees
 - Max zoom in, Small green Dots??
+
+Future Features: 
+- Link to remote sensing such as Remote imaging: https://psmag.com/news/the-dramatic-deforestation-of-cambodia-as-seen-from-space
