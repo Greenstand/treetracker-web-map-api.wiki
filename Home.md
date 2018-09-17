@@ -24,9 +24,12 @@ This is a demo we need for user feedback
 
 #[MVP](https://en.wikipedia.org/wiki/Minimum_viable_product)(To be determined by user feedback) 
 - Shows the user where it is (starts at a worldview, or continental view)
-- Creates a smooth journy for the user to view the specific trees
+- Creates a smooth journey for the user to view the specific trees
 - Allows users to easily view various trees
+
 Ideas
 - Allows the user to tag trees as dead (Maybe even dead or miss matched)
 - Zoom past current minimum zoom, to see specific locations of trees
 - Allows users to identify which point is corresponding with image
+- Turn markers off/on and see trees
+- Max zoom in, Small green Dots??
