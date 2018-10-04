@@ -1,10 +1,9 @@
-Welcome to the Treetracker-web-map wiki
+# Welcome to the Treetracker-web-map wiki
 
 This map is created to be used on other organizations websites. 
 Primary users are individual donors. 
 
 #User Story:
-
 Rebekah O., donated $100USD and was now emailed tree token with 100 trees on it. 
 Now she wants to name her tree, style her photos of trees and share them on her social media. 
 
@@ -23,16 +22,22 @@ This is a demo we need for user feedback
 - Photos/tree data appears at the max level of clustering
 
 #[MVP](https://en.wikipedia.org/wiki/Minimum_viable_product)(To be determined by user feedback) 
-- Shows the user where it is (starts at a worldview, or continental view)
-- Creates a smooth journey for the user to view the specific trees
-- Allows users to easily view various trees
+* Shows the user where it is (starts at a worldview, or continental view)
+* Creates a smooth journey for the user to view the specific trees
+* Allows users to easily view various trees
 
 Ideas
-- Allows the user to tag trees as dead (Maybe even dead or miss matched)
-- Zoom past current minimum zoom, to see specific locations of trees
-- Allows users to identify which point is corresponding with image
-- Turn markers off/on and see trees
-- Max zoom in, Small green Dots??
+* Allows the user to tag trees as dead (Maybe even dead or miss matched)
+* Zoom past current minimum zoom, to see specific locations of trees
+* Allows users to identify which point is corresponding with image
+* Turn markers off/on and see trees
+* Max zoom in, Small green Dots??
+* Tree Icons by tree age ? or tree species? 
 
 Future Features: 
-- Link to remote sensing such as Remote imaging: https://psmag.com/news/the-dramatic-deforestation-of-cambodia-as-seen-from-space
+* Link to remote sensing such as Remote imaging: https://psmag.com/news/the-dramatic-deforestation-of-cambodia-as-seen-from-space
+
+Current features: 
+* Get individual tree: https://www.treetracker.org/?treeid=22687
+* Show Token: https://www.treetracker.org/?token=TanzaniaForest
+
