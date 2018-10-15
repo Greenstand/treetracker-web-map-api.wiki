@@ -17,9 +17,9 @@ This is a demo we need for user feedback
    2. Opens map centered around trees
 
 - Clicking on a cluster
-   1. Zooms to the next level of cluster
+  ~1. Zooms to the next level of cluster~
    
-- Photos/tree data appears at the max level of clustering
+~- Photos/tree data appears at the max level of clustering~
 
 #[MVP](https://en.wikipedia.org/wiki/Minimum_viable_product)(To be determined by user feedback) 
 * Shows the user where it is (starts at a worldview, or continental view)
