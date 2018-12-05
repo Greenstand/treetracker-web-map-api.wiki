@@ -34,6 +34,9 @@ Ideas
 * Max zoom in, Small green Dots??
 * Tree Icons by tree age ? or tree species? 
 
+User Feedback: 
+* Too much clicking
+* Wanted a donor code
 Future Features: 
 * Link to remote sensing such as Remote imaging: https://psmag.com/news/the-dramatic-deforestation-of-cambodia-as-seen-from-space
 
