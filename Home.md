@@ -44,3 +44,5 @@ Current features:
 * Get individual tree: https://www.treetracker.org/?treeid=22687
 * Show Token: https://www.treetracker.org/?token=TanzaniaForest
 
+desired feature: 
+* Hashtag Maps: https://www.treetracker.org/?hastag=oak (tree species)
