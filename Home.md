@@ -1,11 +1,25 @@
 # Welcome to the Treetracker-web-map wiki
+(This Document Needs work) 
+This map is created to be used on other organizations websites, or shared as links or??? 
 
-This map is created to be used on other organizations websites. 
-Primary users are individual donors. 
+## Primary Users: 
+* **Individual donors:** People who want to see the trees they paid for.
+**User Story:**
+Rebekah, donated $100USD and was now emailed tree token with 100 trees on it. 
+Now she wants to name her tree, style her photos of trees and share them on her social media.
 
-#User Story:
-Rebekah O., donated $100USD and was now emailed tree token with 100 trees on it. 
-Now she wants to name her tree, style her photos of trees and share them on her social media. 
+_For Sponsors and Donors
+Whether you planted five, five hundred or five million trees the treetracker is designed to measure, verify and increase your long-term impact, however large it is. We provide a framework for transparency and follow up that pen and paper cannot guarantee._
+
+
+* **Organisations** that want to display the trees they plant
+**User Story:** Small organization plants trees and needs verification for thier efforts to raise funds to plant more. They want to display this on thier website. 
+_For Planting organizations
+Display and measure the impact of your tree planting efforts by creating an ongoing interaction between your donors, your planters and your trees by tracking each individual tree using our digital tool anywhere in the world. Share all trees you have planted or one specific tree - GreenStand's tree tokening system is a flexible tool that allows each donation to be linked to a specific tree or set of trees._
+
+* **Businesses** that want to display their social/environmental impact.
+Such as Ten Tree
+
 
 # Minimum Demo 
 This is a demo we need for user feedback
