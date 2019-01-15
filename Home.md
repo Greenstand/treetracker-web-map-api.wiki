@@ -21,19 +21,15 @@ Display and measure the impact of your tree planting efforts by creating an ongo
 Such as Ten Tree
 
 
-# Minimum Demo 
-This is a demo we need for user feedback
-
-- DONE ~A custom URL with the with the donor's trees (Donor may have thousands of trees or one tree)~
-
-- DONE The link 
+# Current Demo 
+Our current demo needs user feedback
+- A custom URL with the with the donor's trees (Donor may have thousands of trees or one tree)~
+- The link 
    1. Opens map at a zoom level that contains all of a donors tree clusters
    2. Opens map centered around trees
-
-- DONE - Clicking on a cluster
-  ~1. Zooms to the next level of cluster~
-   
-~- Photos/tree data appears at the max level of clustering~
+- Clicking on a cluster
+  1. Zooms to the next level of cluster
+- Shows planter and tree
 
 #[MVP](https://en.wikipedia.org/wiki/Minimum_viable_product)(To be determined by user feedback) 
 * Shows the user where it is (starts at a worldview, or continental view)
