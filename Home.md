@@ -26,11 +26,11 @@ This is a demo we need for user feedback
 
 - DONE ~A custom URL with the with the donor's trees (Donor may have thousands of trees or one tree)~
 
-- The link 
+- DONE The link 
    1. Opens map at a zoom level that contains all of a donors tree clusters
    2. Opens map centered around trees
 
-- Clicking on a cluster
+- DONE - Clicking on a cluster
   ~1. Zooms to the next level of cluster~
    
 ~- Photos/tree data appears at the max level of clustering~
