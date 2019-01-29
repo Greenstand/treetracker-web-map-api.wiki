@@ -16,7 +16,7 @@ Display and measure the impact of your tree planting efforts by creating an ongo
 ### Individual donors 
 People who want to view, manage, track, play with and share the trees they paid for. 
 
-* Private Individuals or business owners who form a highly educated, high income demographic. They are risk-taker investors or altruistic donor individuals or companies.
+* Private Individuals or business owners who form a highly educated, high income demographic. They are risk-taker investors or altruistic donor individuals or companies. They like data.
 * They are likely to be experienced and skeptical donors who have money to donate but need to be convinced their money will create an impact.
 * Social-media savvy individuals who want to leverage their donation and earn do-good bragging rights, but at the same time will promote the cause.
 ### Organizations
@@ -24,8 +24,8 @@ Large and small companies that want to view, track, manage or publicly display t
 
 **Example use cases:**
 
-* Rebekah, an individual donor, donated 00USD and was now emailed a tree token with 100 trees on it. Now she wants to name her tree, style her photos of trees and share them on her social media.
-* A small company plants trees and needs verification for their efforts, so they could raise funds to plant more. They want to display this publicly on their website, as a way to demonstrate their social and environmental impact. (example: Ten Tree, www.tentree.com)
+* Rebekah, an individual donor, donated 100 USD and was now emailed a tree token with 100 trees on it. Now she wants to name her tree, style her photos of trees and share them on her social media.
+* A small company plants trees and needs verification for their efforts, so they could raise funds to plant more. They want to display this publicly on their website, as a way to demonstrate their social and environmental impact. Example: (Ten Tree)[www.tentree.com] or (Amour Vert)[amourvert.com],
  
 ## PRODUCT CORE FEATURES
 ### Treetracker map (for donor usage)
@@ -53,8 +53,6 @@ This is where a donor can view and manage their trees, without the map
 ### Existing features
 * Get individual tree: https://www.treetracker.org/?treeid=22687
 * Show Token: https://www.treetracker.org/?token=TanzaniaForest  
-### Next step/desired features
-* Hashtag Maps: https://www.treetracker.org/?hastag=oak (tree species)
 
 ## CURRENT DEMO
 www.treetracker.org
