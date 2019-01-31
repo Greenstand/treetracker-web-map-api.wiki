@@ -1,6 +1,9 @@
 ## PROJECT OVERVIEW
 ### Summary
 A way for tree donors to view, manage and track their sponsored trees. 
+
+This is meant to be displayed by other organizations, by embedding on other websites or sharing specific links to projects.
+
 ### Unique Value Proposition 
 Greenstand focuses on growing trees and views tree planting as merely the first step in a journey of several years ahead. Planting is easy, growing is hard.
 
@@ -25,7 +28,7 @@ Large and small companies that want to view, track, manage or publicly display t
 **Example use cases:**
 
 * Rebekah, an individual donor, donated 100 USD and was now emailed a tree token with 100 trees on it. Now she wants to name her tree, style her photos of trees and share them on her social media.
-* A small company plants trees and needs verification for their efforts, so they could raise funds to plant more. They want to display this publicly on their website, as a way to demonstrate their social and environmental impact. Example: (Ten Tree)[www.tentree.com] or (Amour Vert)[amourvert.com],
+* A small company plants trees and needs verification for their efforts, so they could raise funds to plant more. They want to display this publicly on their website, as a way to demonstrate their social and environmental impact. Example: [Ten Tree](www.tentree.com] or [Amour Vert](amourvert.com),
  
 ## PRODUCT CORE FEATURES
 ### Treetracker map (for donor usage)
@@ -50,6 +53,16 @@ This is where a donor can view and manage their trees, without the map
 * Shows the user where the trees are (starts at a worldview, or continental view)
 * Creates a smooth journey for the user to view the specific trees
 * Allows users to easily view and switch between various trees  
+
+Proposed Ideas
+* Allows the user to tag trees as dead (Maybe even dead or miss matched)
+* Zoom past current minimum zoom, to see specific locations of trees
+* Allows users to identify which point is corresponding with image
+* Turn markers off/on and see trees
+* Max zoom in, Small green Dots??
+* Tree Icons by tree age ? or tree species?
+
+
 ### Existing features
 * Get individual tree: https://www.treetracker.org/?treeid=22687
 * Show Token: https://www.treetracker.org/?token=TanzaniaForest  
