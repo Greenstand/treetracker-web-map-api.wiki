@@ -1,3 +1,5 @@
+# Welcome to the Tree Tracker Wiki
+Please reach out if you require edit privileges.
 ## PROJECT OVERVIEW
 ### Summary
 A way for tree donors to view, manage and track their sponsored trees. 
