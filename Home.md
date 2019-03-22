@@ -67,7 +67,8 @@ Proposed Ideas
 
 ### Existing features
 * Get individual tree: https://www.treetracker.org/?treeid=22687
-* Show Token: https://www.treetracker.org/?token=TanzaniaForest  
+* Show Token: https://www.treetracker.org/?token=TanzaniaForest
+* Show Organization: https://www.treetracker.org//?organization=6  
 
 ## CURRENT DEMO
 www.treetracker.org
