@@ -54,10 +54,11 @@ This is where a donor can view and manage their trees, without the map
 ## PROPOSED MVP FEATURES 
 * Shows the user where the trees are (starts at a worldview, or continental view)
 * Creates a smooth journey for the user to view the specific trees
-* Allows users to easily view and switch between various trees  
+* Navigate trees, allow users to easily view and switch between various trees  
 
 Proposed Ideas
-* Allows the user to tag trees as dead (Maybe even dead or miss matched)
+* Tree Management: Flag, Unapprove, remove
+Allows the user to tag trees as dead (Maybe even dead or miss matched)
 * Zoom past current minimum zoom, to see specific locations of trees
 * Allows users to identify which point is corresponding with image
 * Turn markers off/on and see trees
