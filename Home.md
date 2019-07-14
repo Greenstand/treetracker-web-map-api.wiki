@@ -1,4 +1,4 @@
-# Welcome to the Tree Tracker Wiki
+# Welcome to the Tree Tracker Web Map Wiki
 Please reach out if you require edit privileges.
 ## PROJECT OVERVIEW
 ### Summary
@@ -75,7 +75,7 @@ Allows the user to tag trees as dead (Maybe even dead or miss matched)
 www.treetracker.org
  
 Our current demo needs user feedback
-* A custom URL with the with the donor's trees (Donor may have thousands of trees or one tree)~
+* A custom URL with the donor's trees (Donor may have thousands of trees or one tree)~
 * The link  
 -Opens map at a zoom level that contains all of a donors tree clusters  
 -Opens map centered around trees
