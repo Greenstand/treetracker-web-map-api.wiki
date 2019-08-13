@@ -1,4 +1,4 @@
-#Git/Github Clone or Download Issues
+# Git/Github Clone or Download Issues
 Problem: 
 Followed the steps which were mentioned in https://github.com/Greenstand/treetracker-web-map
 This step was throwing an error : -> .    git clone git@github.com:Greenstand/treetracker-web-map.git
@@ -7,7 +7,7 @@ Solution: git clone https://github.com/Greenstand/treetracker-web-map.git
 
 Try to click on "Clone or download" in https://github.com/Greenstand/treetracker-web-map for the link.
 
-#Pull Request Issue
+# Pull Request Issue
 Problem: I was trying to commit changes in git, where it showed me error as permission denied.
 "remote: Permission to Greenstand/treetracker-web-map.git denied to ......
 
