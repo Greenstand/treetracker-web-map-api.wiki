@@ -88,3 +88,6 @@ Our current demo needs user feedback
 * Too much clicking
 * Wanted a donor code Future Features:
 * Link to remote sensing such as Remote imaging: https://psmag.com/news/the-dramatic-deforestation-of-cambodia-as-seen-from-space
+* User wanted Selfi on the map
+* User wanted donor name on the map
+* User wanted notes on the map
