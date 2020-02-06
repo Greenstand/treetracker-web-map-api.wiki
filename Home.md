@@ -15,7 +15,7 @@ Whether you planted five, five hundred or five million trees the Treetracker is 
 
 **For Planting Organizations**
 
-Display and measure the impact of your tree planting efforts by creating an ongoing interaction between your donors, your planters and your trees by tracking each individual tree using our digital tool anywhere in the world. Share all trees you have planted or one specific tree - GreenStand's tree tokening system is a flexible tool that allows each donation to be linked to a specific tree or set of trees.
+Display and measure the impact of your tree planting efforts by creating an ongoing interaction between your donors, your planters and your trees by tracking each individual tree using our digital tool anywhere in the world. Share all trees you have planted or one specific tree - GreenStand's tree tokening system allow each verification of a tree to be moved between wallets. Which allows each donation or sale to be linked to a specific tree or set of trees.
  
 ## PRIMARY USERS
 ### Individual donors 
@@ -30,10 +30,11 @@ Large and small companies that want to view, track, manage or publicly display t
 **Example use cases:**
 
 * Rebekah, an individual donor, donated 100 USD and was now emailed a tree token with 100 trees on it. Now she wants to name her tree, style her photos of trees and share them on her social media.
-* A small company plants trees and needs verification for their efforts, so they could raise funds to plant more. They want to display this publicly on their website, as a way to demonstrate their social and environmental impact. Example: [Ten Tree](www.tentree.com] or [Amour Vert](amourvert.com),
+* A small company plants trees and needs verification for their efforts, so they could raise funds to plant more. They want to display this publicly on their website, as a way to demonstrate their social and environmental impact. Example: [Ten Tree](www.tentree.com] or [Amour Vert](amourvert.com)
+* A marketing company is selling trees to other companies. They want to be able to give their users trees with a branded experience. 
  
 ## PRODUCT CORE FEATURES
-### Treetracker map (for donor usage)
+### Treetracker map (for donor, patron usage)
 * View trees that one sponsored on a world map (via map markers and actual tree photos)
 * Various, smoothly scrollable zoom levels - from world overview to individual tree. 
 * Easily click/highlight individual tree markers and see relevant, specific tree information (status, planter information, date planted, species, estimated social and environmental impact, etc) 
@@ -41,6 +42,7 @@ Large and small companies that want to view, track, manage or publicly display t
 * Update or flag tree information (e.g. flag the tree as dead, mismatched, etc)
 * A public display view for organizations to integrate on their websites, to demonstrate their impact and effort.
 * Map view with and without markers
+
 ### Dashboard/landing page
 This is where a donor can view and manage their trees, without the map 
 
