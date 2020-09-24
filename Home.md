@@ -6,6 +6,9 @@ A way for tree donors to view, manage and track their sponsored trees.
 
 This is meant to be displayed by other organizations, by embedding on other websites or sharing specific links to projects.
 
+### Meeting minutes
+[[meeting minutes]]
+
 ### Unique Value Proposition 
 Greenstand focuses on growing trees and views tree planting as merely the first step in a journey of several years ahead. Planting is easy, growing is hard.
 
