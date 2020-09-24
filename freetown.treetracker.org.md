@@ -15,3 +15,4 @@
 * when accessing an organizational map, use a custom specified bounds and zoom level by default.
   * should these bounds be saved in the database?  or a configuration file?
 
+* aerial imagery, custom map tiles
