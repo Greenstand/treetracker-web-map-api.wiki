@@ -4,7 +4,7 @@
 
 
 * implement organization map filter to respect hierarchical relationship between entities
- * entity_relationship table holds this relationship
+  * entity_relationship table holds this relationship
 
 * point freetown.treetracker.org to the organization map
 
@@ -13,5 +13,5 @@
 * use catchment areas to create counts for each CBO on the landing map
 
 * when accessing an organizational map, use a custom specified bounds and zoom level by default.
- * should these bounds be saved in the database?  or a configuration file?
+  * should these bounds be saved in the database?  or a configuration file?
 
