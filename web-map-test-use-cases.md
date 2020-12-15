@@ -13,6 +13,8 @@
    1. TODO: more setup required by dev team
 1. Wallet map
    1. http://test.treetracker.org?wallet=Scotty.Marks30
+   1. http://wallet.test.treetracker.org/@Scotty.Marks30
+       1. This link should show wallet info (token, etc)
 1. Individual tree
    1. http://test.treetracker.org/?treeid=1055670
 1. Embedded map
