@@ -7,6 +7,7 @@
    1. Capture details display correctly
    1. Zoom targets work reasonably well
    1. Out of bounds feature works reasonably well
+   1. Page through individual trees slides (next tree button on tree image)
 1. Sharing feature
 1. Organizational map
    1. http://test.treetracker.org/?map_name=freetown
